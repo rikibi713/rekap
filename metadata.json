@@ -1,0 +1,6 @@
+{
+  "name": "Rekap Nilai Siswa",
+  "description": "Aplikasi rekapitulasi nilai rapor siswa kelas 4, 5, dan 6 semester 1-2 dengan panel guru dan panel cek data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
